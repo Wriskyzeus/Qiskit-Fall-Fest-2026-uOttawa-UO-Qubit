@@ -1,7 +1,29 @@
+# Python and packaging
 __pycache__/
+*.py[cod]
 *.egg-info/
 .pytest_cache/
-.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Environments and credentials
+.venv/
+venv/
 .env
+.env.*
+!.env.example
 *.token
+
+# IDEs and notebooks
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+
+# Working outputs (curated reported_results remain versioned)
 results/figs/
+results/ibm_jobs/
